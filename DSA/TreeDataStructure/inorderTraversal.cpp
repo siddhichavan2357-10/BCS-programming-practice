@@ -9,7 +9,7 @@ class Node
     Node *left;
     Node *right;
 
-    Node(int value)     //constructor
+      Node(int value)     //constructor
     {
         data=value;
         right=left=NULL;
@@ -46,6 +46,7 @@ void inOrderTraversal(Node *root)
         inOrderTraversal(root->right);
     
 }
+
 int main()
 {
    vector<int> preOrder={1,2,-1,-1,3,4,-1,-1,5,-1,-1};
