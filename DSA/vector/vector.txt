@@ -1,0 +1,50 @@
+
+header file =>  #include <vector>
+
+dynamic memory allocation (NO fixed size)
+continuous memory allocation
+
+declaration 
+vector<datatype> vector_name;
+vector<datatype> vector_name(size);
+vector<datatype> vector_name ={ ele1,ele2,...,elen};
+example:
+vector <int> v;
+vector <int> p(2);
+vector<float> f={1.2,3.4,4.5};
+
+vector Operations :
+1. size() 
+ returns size of vector
+ example:
+ v.size();
+
+2  capacity()
+returns capacity of vector that depends on the compiler
+vec.capacity();
+capacity >= size
+as size increases capacity will increases according to size.
+we can decrease size but once a capacity increases we can not decrease it.
+capacity generally increases multiple of 2 of capacity or current size *2
+
+3 resize();
+p.resize(5)
+
+4. Push_back() 
+insert element at the end.
+example:
+ v.push_back(2);
+
+5. pop_back();
+To delete last elemet of vector.
+
+6. insert(postion , value);
+vect.insert(vect.begin()+2,3);
+vect.insert(vect.end()-1,4);
+To insert at specific position ,position is related to start or end.
+
+7. delete(postion);
+To delete at specific position ,position is related to start or end.
+
+8. clear();
+To delete all elements for the vector.
