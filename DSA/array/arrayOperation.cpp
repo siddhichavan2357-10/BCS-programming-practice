@@ -90,7 +90,7 @@ int main()
         }
 
     }
-    while(choice<1 || choice<4);
+    while(choice>0 && choice<4);
     
     
 
